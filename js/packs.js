@@ -54,7 +54,7 @@
       titles: {
         naughty: ['{year}, {area}에 문을 연 {name}', '{year} — {name}, {noun} 하나 시작합니다', '{area}에 생긴 새 {noun}, {name}'],
         bold: ['{year}, {name} 오픈 선언', '{name}, 오늘부터 {area:은/는} 우리 무대다', '{year} — 물러설 곳 없는 {noun} {name}'],
-        fact: ['{year} 개업 — {name}의 기록', '{name}, {year} {area}에 첫 장을 열다', '{year} · {area} · {name} — 사실만 적었습니다'],
+        fact: ['{year} · {name}의 기록', '{name}, {year} {area}에 첫 장을 열다', '{year} · {area} · {name} — 사실만 적었습니다'],
         warm: ['{year}, {area}의 작은 불빛 {name}', '{area}에 자리한 단골집 {name}의 이야기', '{year}의 저녁, {name:이/가} 문을 열었습니다']
       },
       openings: {
@@ -84,7 +84,7 @@
       closings: {
         naughty: ['잘하는 것 하나만 들고 왔습니다. {hl1}입니다.', '큰소리는 안 하겠습니다. 한 접시 드시고 판단하세요.', '어색하면 더 좋습니다. 금방 편해질 겁니다.'],
         bold: ['한 번 오시면 이유를 아시게 됩니다.', '오늘부터 {area}의 기준은 여기서 시작합니다.', '기대하셔도 좋습니다. 이미 각오는 끝났습니다.'],
-        fact: ['{year}부터 쌓아 온 것을 오늘부터 보여 드립니다.', '재료와 기록, 전부 투명하게 보여 드리겠습니다.', '말보다 증거로 판단하시면 됩니다.'],
+        fact: ['{yearFrom}부터 쌓아 온 것을 오늘부터 보여 드립니다.', '재료와 기록, 전부 투명하게 보여 드리겠습니다.', '말보다 증거로 판단하시면 됩니다.'],
         warm: ['오늘 하루도 수고 많으셨습니다. 편하게 들러 주세요.', '문 열어 두겠습니다. 언제 오셔도 반갑습니다.', '오래오래 같은 자리에서 기다리겠습니다.']
       },
       signoff: '— {name} 사장 일동'
@@ -94,7 +94,7 @@
       wall: {
         naughty: ['잘하는 것만 팝니다. 못하는 건 안 팝니다', '{hl1}, 이거 하나는 자부합니다', '{area}에서 제일 친절한지 제일 수다스러운지', '오늘도 정상 영업. 내일도 정상 영업. 그게 전부입니다'],
         bold: ['{hl1} 하나로 승부합니다', '맛없으면 제가 먹습니다', '한 점의 타협도 없습니다', '{name} — 이름값은 제가 하겠습니다'],
-        fact: ['오늘 만든 것은 오늘 다 팝니다', '{careerBadge} — 숫자는 거짓말을 못 합니다', '가격표에 숨은 숫자 없습니다', '{year}부터 {area}에서 정직하게'],
+        fact: ['오늘 만든 것은 오늘 다 팝니다', '{careerBadge} — 숫자는 거짓말을 못 합니다', '가격표에 숨은 숫자 없습니다', '{yearFrom}부터 {area}에서 정직하게'],
         warm: ['오늘 하루 수고했어요. 한 잔하고 가세요', '문 열어 뒀습니다. 들어와 따뜻하게 챙겨 드세요', '{area}의 늦은 저녁, 불 켜 두겠습니다', '처음 오셔도, 매일 오셔도 좋습니다']
       },
       strength: ['{hl} — {name}의 든든한 약속', '{hl} — 편하게 누려 보세요', '{hl} — {name:이/가} 지키는 규칙'],
@@ -187,7 +187,7 @@
       deliveryIntro: {
         naughty: ['{year} {area}에 문을 연 {name}입니다. {signMain} — 이 한 줄이 전부입니다.', '큰소리 없이 한 접시로 말하는 {noun}, {name}입니다.'],
         bold: ['{year}, {area}에 문을 연 {name}. {signMain} — 각오는 이미 끝냈습니다.', '오늘 문 연 {noun} {name}입니다. 자신 있는 것만 팝니다.'],
-        fact: ['{year} 개업, {area}의 {name}입니다. {careerLine}', '{area} {name}입니다. 대표 메뉴는 {list}입니다.'],
+        fact: ['{year} — {area}의 {name}입니다. {careerLine}', '{area} {name}입니다. 대표 메뉴는 {list}입니다.'],
         warm: ['{year}, {area}에 작은 불을 켠 {name}입니다. 편하게 들러 주세요.', '오늘 하루 수고한 분께 따뜻한 한 끼를 드리고 싶어 문을 열었습니다.']
       },
       deliveryClose: ['{area}에서 {kw1}, {kw2} 찾으신다면 {name:을/를} 기억해 주세요.', '주문 전에 궁금한 점은 편하게 전화 주세요.'],
@@ -279,7 +279,7 @@
       closings: {
         naughty: ['We brought one thing we’re good at: {hl1}.', 'No big talk. Try one plate and decide.', 'Awkward is fine. You’ll feel at home soon.'],
         bold: ['Come once — you’ll know why.', 'From today, {area}’s standard starts here.', 'Expect a lot. We’re ready.'],
-        fact: ['What we’ve built since {year}, we show from today.', 'Ingredients and records — all transparent.', 'Judge by evidence, not words.'],
+        fact: ['What we’ve built since {yearFrom}, we show from today.', 'Ingredients and records — all transparent.', 'Judge by evidence, not words.'],
         warm: ['You worked hard today. Stop by whenever.', 'The door stays open. Glad to see you anytime.', 'Same seat, for a long time.']
       },
       signoff: '— {name}'
@@ -289,7 +289,7 @@
       wall: {
         naughty: ['We sell what we’re good at. Nothing else', '{hl1} — this one we stand by', 'Most friendly in {area}, or most talkative?', 'Open today. Open tomorrow. That’s it'],
         bold: ['{hl1} is our whole bet', 'If it’s not good, I’ll eat it', 'Zero compromise, slice by slice', '{name} — I’ll live up to the name'],
-        fact: ['What we make today, we sell today', '{careerBadge} — numbers don’t lie', 'No hidden numbers on the menu', 'Honest in {area} since {year}'],
+        fact: ['What we make today, we sell today', '{careerBadge} — numbers don’t lie', 'No hidden numbers on the menu', 'Honest in {area} since {yearFrom}'],
         warm: ['You worked hard today. One glass, then home', 'The door’s open. Come in and get warm', 'Late evenings in {area} — light stays on', 'First time or every day — welcome']
       },
       strength: ['{hl} — a solid promise from {name}', '{hl} — enjoy it comfortably', '{hl} — the house rule at {name}'],
@@ -474,7 +474,7 @@
       closings: {
         naughty: ['得意なもの一つだけ持ってきました。{hl1}です。', '大きな声は出しません。一皿食べて判断してください。', 'ぎこちなくても大歓迎。すぐに馴染みます。'],
         bold: ['一度来れば理由がわかります。', '今日から{area}の基準はここから始まります。', '期待していいですよ。覚悟はできています。'],
-        fact: ['{year}から積み上げたものを今日から見せます。', '材料と記録、全部透明に見せます。', '言葉より証拠で判断してください。'],
+        fact: ['{yearFrom}から積み上げたものを今日から見せます。', '材料と記録、全部透明に見せます。', '言葉より証拠で判断してください。'],
         warm: ['今日もお疲れさまでした。気軽に寄ってください。', 'ドアは開けておきます。いつ来ても嬉しいです。', '長く同じ場所で待っています。']
       },
       signoff: '— {name} 店主一同'
@@ -484,7 +484,7 @@
       wall: {
         naughty: ['得意なものだけ売ります。苦手なものは出しません', '{hl1}、これだけは自信があります', '{area}で一番優しいのか、一番おしゃべりなのか', '今日も通常営業。明日も通常営業。それが全部です'],
         bold: ['{hl1}一本で勝負します', 'まずかったら私が食べます', '一欠片も妥協しません', '{name} — 名前の責任は私が取ります'],
-        fact: ['今日作ったものは今日全部売ります', '{careerBadge} — 数字は嘘をつきません', 'メニューに隠れた数字はありません', '{year}から{area}で正直に'],
+        fact: ['今日作ったものは今日全部売ります', '{careerBadge} — 数字は嘘をつきません', 'メニューに隠れた数字はありません', '{yearFrom}から{area}で正直に'],
         warm: ['今日もお疲れさまでした。一杯飲んで帰ってください', 'ドアは開けてあります。入って温まってください', '{area}の遅い夜、灯りはつけておきます', '初めてでも、毎日でも嬉しいです']
       },
       strength: ['{hl} — {name}の確かな約束', '{hl} — どうぞごゆっくり', '{hl} — {name}が守る決まり'],

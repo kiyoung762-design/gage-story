@@ -139,6 +139,8 @@
     var ym = yearRaw.match(/(19|20)\d{2}/);
     var yearNum = ym ? ym[0] : '';
     var yearStamp = yearNum ? ((/since/i.test(yearRaw) ? 'SINCE ' : 'EST. ') + yearNum) : '';
+    // 조사(부터/から/since)가 붙는 자리에 쓰는 연도: "Since 1994" → "1994년" / "1994年" / "1994"
+    var yearFrom = yearNum ? (lang === 'ko' ? yearNum + '년' : (lang === 'ja' ? yearNum + '年' : yearNum)) : (yearRaw || pack.defaults.year);
 
     var careerRaw = String(p.career || '').trim().slice(0, 40);
     var cp = parseCareer(careerRaw, lang);
@@ -209,7 +211,7 @@
       hlList: hls.length ? hls : [hl1],
       hl1: hl1, hl2: hl2, hl3: hl3,
       list: list,
-      year: year, yearRaw: yearRaw, yearNum: yearNum, yearStamp: yearStamp,
+      year: year, yearFrom: yearFrom, yearRaw: yearRaw, yearNum: yearNum, yearStamp: yearStamp,
       career: careerRaw, careerWho: careerWho, careerNum: careerNum, careerUnit: careerUnit,
       careerBadge: careerBadge, careerPunch: careerPunch,
       signMain: '', careerLine: ''
@@ -466,7 +468,7 @@
           kw1: 'k1', kw2: 'k2', kw3: 'k3', keywords: ind.keywords[lang], whys: ind.whys[lang],
           story: '', event: 'e', career: 'a 30년', careerWho: 'a', careerNum: '30년', careerUnit: '년',
           careerBadge: 'a 30년 내공', careerPunch: 'p', careerLine: 'p', signMain: 's',
-          year: pack.defaults.year, yearRaw: '2026년', yearNum: '2026', yearStamp: 'EST. 2026'
+          year: pack.defaults.year, yearFrom: '2026년', yearRaw: '2026년', yearNum: '2026', yearStamp: 'EST. 2026'
         };
         var signN = signPool(sampleCtx, ind, pack).length;
         var openings = (pack.story.openings[tone] || []).length;
