@@ -1,7 +1,7 @@
 /* 가게스토리 서비스 워커
  * - 앱 껍데기(index·css·js·아이콘·표지)를 캐시해 두고 오프라인에서도 열린다.
  * - 모든 입력과 저장한 가게는 이 기기의 브라우저(localStorage)에만 남는다. 서버로 보내지 않는다. */
-const CACHE = 'gage-story-v1';
+const CACHE = 'gage-story-v2';
 const SHELL = [
   './',
   './index.html',
